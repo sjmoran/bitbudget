@@ -13,6 +13,9 @@ and exists to answer one question that today is mostly answered by vendor blog p
 **when you binarise / int8 / RaBitQ / product‑quantise / Matryoshka‑truncate your embeddings,
 what do you actually lose?**
 
+The scripts and result artifacts behind the survey's own measurements are in
+[sjmoran/projection-quantisation-survey](https://github.com/sjmoran/projection-quantisation-survey) under `benchmark/`.
+
 ## The headline finding
 
 > **Bits beat dimensions.** Spending a fixed byte budget on *more coarsely quantised*
