@@ -27,7 +27,7 @@ all = ["sentence-transformers>=2.2", "faiss-cpu>=1.7.4"]
 bitbudget = "bitbudget.cli:main"
 
 [project.urls]
-Paper = "https://arxiv.org/abs/2510.04127"
+Paper = "https://doi.org/10.1109/TKDE.2026.3766310"
 Leaderboard = "https://github.com/sjmoran/bitbudget/blob/main/LEADERBOARD.md"
 
 [tool.setuptools.packages.find]
