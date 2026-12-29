@@ -85,6 +85,10 @@
     "binary-mean": {
       "axis": "quantisation",
       "desc": "1-bit sign code thresholded at the per-coordinate MEAN, not at zero. A zero threshold assumes mean-centred data (LSH assumption A1); for off-centre embeddings like e5 it wastes most bits, and re-centring the threshold recovers them (e5: 53% -> 86% of float). Where the threshold is placed can matter as much as how many bits are spent."
+    },
+    "yihao-tcq2of3+rerank": {
+      "axis": "quantisation",
+      "desc": "Yihao WANG. A fixed 64-state trellis encodes three coordinates in two bits. The packed index takes 32 bytes per MiniLM vector. Exact top-100 reranking also needs access to the original vectors."
     }
   },
   "embedders": [
@@ -729,6 +733,15 @@
       "dim": 384,
       "note": "384-d",
       "rows": [
+        {
+          "method": "yihao-tcq2of3+rerank",
+          "axis": "quantisation",
+          "bytes": 32,
+          "ndcg": 0.444,
+          "pct": 99.9,
+          "std": 0.1,
+          "lossless": true
+        },
         {
           "method": "binary",
           "axis": "quantisation",

@@ -1,0 +1,121 @@
+{
+  "embedder": "minilm",
+  "corpora": [
+    "scifact",
+    "nfcorpus",
+    "arguana"
+  ],
+  "dim": 384,
+  "per_corpus": {
+    "scifact": [
+      {
+        "method": "yihao-tcq2of3+rerank",
+        "axis": "quantisation",
+        "bytes": 32.0,
+        "ndcg": 0.6444,
+        "recall": 0.985,
+        "pct_float": 99.9
+      },
+      {
+        "method": "binary+rerank",
+        "axis": "quantisation",
+        "bytes": 48.0,
+        "ndcg": 0.6425,
+        "recall": 0.9463,
+        "pct_float": 99.6
+      },
+      {
+        "method": "float32",
+        "axis": "none",
+        "bytes": 1536.0,
+        "ndcg": 0.6451,
+        "recall": 1.0,
+        "pct_float": 100.0
+      }
+    ],
+    "nfcorpus": [
+      {
+        "method": "yihao-tcq2of3+rerank",
+        "axis": "quantisation",
+        "bytes": 32.0,
+        "ndcg": 0.3156,
+        "recall": 0.9517,
+        "pct_float": 99.7
+      },
+      {
+        "method": "binary+rerank",
+        "axis": "quantisation",
+        "bytes": 48.0,
+        "ndcg": 0.3151,
+        "recall": 0.9136,
+        "pct_float": 99.5
+      },
+      {
+        "method": "float32",
+        "axis": "none",
+        "bytes": 1536.0,
+        "ndcg": 0.3166,
+        "recall": 1.0,
+        "pct_float": 100.0
+      }
+    ],
+    "arguana": [
+      {
+        "method": "yihao-tcq2of3+rerank",
+        "axis": "quantisation",
+        "bytes": 32.0,
+        "ndcg": 0.5042,
+        "recall": 0.9985,
+        "pct_float": 99.8
+      },
+      {
+        "method": "binary+rerank",
+        "axis": "quantisation",
+        "bytes": 48.0,
+        "ndcg": 0.5049,
+        "recall": 0.9955,
+        "pct_float": 100.0
+      },
+      {
+        "method": "float32",
+        "axis": "none",
+        "bytes": 1536.0,
+        "ndcg": 0.505,
+        "recall": 1.0,
+        "pct_float": 100.0
+      }
+    ]
+  },
+  "aggregate": [
+    {
+      "method": "yihao-tcq2of3+rerank",
+      "axis": "quantisation",
+      "bytes": 32.0,
+      "ndcg": 0.488,
+      "ndcg_std": 0.135,
+      "pct_float": 99.8,
+      "pct_float_std": 0.1,
+      "n_corpora": 3
+    },
+    {
+      "method": "binary+rerank",
+      "axis": "quantisation",
+      "bytes": 48.0,
+      "ndcg": 0.487,
+      "ndcg_std": 0.134,
+      "pct_float": 99.7,
+      "pct_float_std": 0.2,
+      "n_corpora": 3
+    },
+    {
+      "method": "float32",
+      "axis": "none",
+      "bytes": 1536.0,
+      "ndcg": 0.489,
+      "ndcg_std": 0.135,
+      "pct_float": 100.0,
+      "pct_float_std": 0.0,
+      "n_corpora": 3
+    }
+  ]
+}

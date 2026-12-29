@@ -9,6 +9,14 @@
   "per_corpus": {
     "scifact": [
       {
+        "method": "yihao-tcq2of3+rerank",
+        "axis": "quantisation",
+        "bytes": 32.0,
+        "ndcg": 0.6444,
+        "recall": 0.985,
+        "pct_float": 99.9
+      },
+      {
         "method": "binary",
         "axis": "quantisation",
         "bytes": 48.0,
@@ -98,6 +106,14 @@
       }
     ],
     "nfcorpus": [
+      {
+        "method": "yihao-tcq2of3+rerank",
+        "axis": "quantisation",
+        "bytes": 32.0,
+        "ndcg": 0.3156,
+        "recall": 0.9517,
+        "pct_float": 99.7
+      },
       {
         "method": "binary",
         "axis": "quantisation",
@@ -189,6 +205,14 @@
     ],
     "arguana": [
       {
+        "method": "yihao-tcq2of3+rerank",
+        "axis": "quantisation",
+        "bytes": 32.0,
+        "ndcg": 0.371,
+        "recall": 0.9985,
+        "pct_float": 100.0
+      },
+      {
         "method": "binary",
         "axis": "quantisation",
         "bytes": 48.0,
@@ -279,6 +303,16 @@
     ]
   },
   "aggregate": [
+    {
+      "method": "yihao-tcq2of3+rerank",
+      "axis": "quantisation",
+      "bytes": 32.0,
+      "ndcg": 0.444,
+      "ndcg_std": 0.144,
+      "pct_float": 99.9,
+      "pct_float_std": 0.1,
+      "n_corpora": 3
+    },
     {
       "method": "binary",
       "axis": "quantisation",
