@@ -28,6 +28,7 @@ your row with the generated results card attached. See [CONTRIBUTING.md](CONTRIB
 
 | Method | Axis | Bytes/vec | nDCG@10 | % of float |
 |---|---|---|---|---|
+| yihao-tcq2of3+rerank | quantisation | 32 | 0.425 | 99.9 ± 0.1 |
 | binary | quantisation | 48 | 0.375 | 88 ± 3 |
 | binary+rerank | quantisation | 48 | 0.424 | **100 ± 0** |
 | pq | quantisation | 48 | 0.401 | 94 ± 3 |
@@ -36,6 +37,8 @@ your row with the generated results card attached. See [CONTRIBUTING.md](CONTRIB
 | matryoshka | projection | 384 | 0.324 | 75 ± 5 |
 | pca | projection | 384 | 0.358 | 83 ± 6 |
 | float32 | none | 1536 | 0.425 | 100 |
+
+Yihao WANG's [trellis method and measurements](measurements/yihao-tcq/README.md) use a 32-byte search index and rerank 100 candidates from the original vectors. The table uses the four-corpus release protocol. The linked cards also report the current ArguAna scoring rule.
 
 **Reading it.** At a matched footprint the quantisation‑axis methods (binary, PQ, RaBitQ)
 dominate the projection‑axis ones (Matryoshka, PCA): bits beat dimensions. A one‑bit code with

@@ -1,0 +1,46 @@
+{
+  "scifact": {
+    "vector_count": 5183,
+    "wire_bytes": 165856,
+    "bytes_per_document": 32.0,
+    "wire_sha256": "dbe4f7cf59567bbe55e93fad66f696547b99db92f6b8a55a1dc0a5a6be030a0a",
+    "reconstruction_sha256": "6faacd0a952843918a830e837a4de3917f7a4bca2ef74d4202fbc14b267990c6",
+    "source_sha256": "825c3dbe28ce2a01fa3308f45ccaa848259934c6de7184cc8abb3ac1c8fc8645",
+    "cold_float32_documents_bytes": 7961088,
+    "candidate_fetch_limit_per_query": 100,
+    "per_vector_side_information_bytes": 0
+  },
+  "nfcorpus": {
+    "vector_count": 3633,
+    "wire_bytes": 116256,
+    "bytes_per_document": 32.0,
+    "wire_sha256": "d6164dccc98774aa3cfa9065709075689a8d94e02cdc13f02f95998dff95f3f0",
+    "reconstruction_sha256": "6f9d8522d901fbb5ae350c7ee638490faa46529463bee9b49238d7d593b82abc",
+    "source_sha256": "825c3dbe28ce2a01fa3308f45ccaa848259934c6de7184cc8abb3ac1c8fc8645",
+    "cold_float32_documents_bytes": 5580288,
+    "candidate_fetch_limit_per_query": 100,
+    "per_vector_side_information_bytes": 0
+  },
+  "arguana": {
+    "vector_count": 8674,
+    "wire_bytes": 277568,
+    "bytes_per_document": 32.0,
+    "wire_sha256": "56d5d7236b69ad5c09e408f62b123764bc45a75207b688eef1e1e22c2a79cd27",
+    "reconstruction_sha256": "a2579108ba78c35315f4163fa1cfea89b168cd18ab46c677e51cface4272498c",
+    "source_sha256": "825c3dbe28ce2a01fa3308f45ccaa848259934c6de7184cc8abb3ac1c8fc8645",
+    "cold_float32_documents_bytes": 13323264,
+    "candidate_fetch_limit_per_query": 100,
+    "per_vector_side_information_bytes": 0
+  },
+  "fiqa": {
+    "vector_count": 57638,
+    "wire_bytes": 1844416,
+    "bytes_per_document": 32.0,
+    "wire_sha256": "faf045d39ad9d407829e2e8b7674f157575eb3336d0d699ca43d2dbc753e99c5",
+    "reconstruction_sha256": "f7bd32718780596343193fbb8b02644c0c862d112b0b96ccafa8528f6a102967",
+    "source_sha256": "825c3dbe28ce2a01fa3308f45ccaa848259934c6de7184cc8abb3ac1c8fc8645",
+    "cold_float32_documents_bytes": 88531968,
+    "candidate_fetch_limit_per_query": 100,
+    "per_vector_side_information_bytes": 0
+  }
+}
